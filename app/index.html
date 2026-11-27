@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DealRadar — Real Black Friday Deals 2026</title>
+  <meta name="description" content="Black Friday and Cyber Monday deals checked by hand on 27 Nov 2026: real products, real stores, real prices, and an honest verdict on each one.">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="eyebrow">Black Friday &middot; Cyber Monday 2026</p>
+      <h1>DealRadar</h1>
+      <p class="tagline">Real deals, checked by hand — no inflated "was" prices, no filler.</p>
+      <p class="meta">All prices checked <strong id="checked-date"></strong> &middot; Sale runs to <strong id="sale-ends"></strong></p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="list">
+      <div id="stats" class="stats" aria-label="Deal summary"></div>
+
+      <div class="controls" id="controls">
+        <label class="search-label">Search
+          <input id="search" type="search" placeholder="Search products, brands, stores…" autocomplete="off">
+        </label>
+        <label>Category
+          <select id="category"></select>
+        </label>
+        <label>Store
+          <select id="store"></select>
+        </label>
+        <label>Min. discount
+          <select id="min-discount">
+            <option value="">Any discount</option>
+            <option value="20">20% off or more</option>
+            <option value="30">30% off or more</option>
+            <option value="40">40% off or more</option>
+            <option value="50">50% off or more</option>
+          </select>
+        </label>
+        <label>Sort by
+          <select id="sort">
+            <option value="verdict">Best verdict first</option>
+            <option value="discount">Biggest % off</option>
+            <option value="saved">Biggest $ saving</option>
+            <option value="price-low">Lowest price</option>
+            <option value="price-high">Highest price</option>
+          </select>
+        </label>
+      </div>
+
+      <p id="result-count" class="result-count" aria-live="polite"></p>
+      <div id="grid" class="grid"></div>
+
+      <section class="how">
+        <h2>How these deals were checked</h2>
+        <p>Every deal on this page was found and checked by the site's maker on 27 Nov 2026, reading the price at the store or in a deals roundup that names the store. Each card shows when its price was checked and where it was read. The verdict on each deal says whether it is really a deal: <strong>All-time low</strong> means the lowest price the source has tracked, <strong>Strong deal</strong> a big cut on a real price, <strong>Good deal</strong> a genuine saving, and <strong>Routine sale</strong> a modest cut worth a second look. Prices can change — the store link opens the product at its store so you can see the live price before you buy.</p>
+      </section>
+    </section>
+
+    <section id="detail" hidden></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>DealRadar is an independent deal finder. It is not affiliated with Amazon, Best Buy, Disney+, or any brand listed. Product names and store names belong to their owners. Prices were read on 27 Nov 2026 and may have changed since.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
